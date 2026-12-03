@@ -1,4 +1,6 @@
-CREATE DATABASE customer_db;
+CREATE DATABASE IF NOT EXISTS customer_db;
+
+USE customer_db;
 
 CREATE TABLE customers (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -20,3 +22,5 @@ VALUES
     ('Mason Wilson', 'mason.wilson@example.com', '555-0108', 'Phoenix'),
     ('Isabella Martinez', 'isabella.martinez@example.com', '555-0109', 'San Diego'),
     ('Lucas Anderson', 'lucas.anderson@example.com', '555-0110', 'Atlanta');
+
+SELECT * FROM customers;
