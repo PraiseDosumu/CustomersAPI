@@ -2,6 +2,7 @@ from sqlalchemy import Column, Integer, String, DECIMAL, Text, TIMESTAMP
 from sqlalchemy.sql import func
 from database import Base, engine
 
+
 class Customer(Base):
     __tablename__ = "customers"
 
